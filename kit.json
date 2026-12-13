@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "zelda-oracle-seasons-gbc-toolkit",
+  "name": "The Legend of Zelda: Oracle of Seasons Co-op Kit",
+  "system": "Game Boy / Color",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore Subrosia together",
+  "requirements": "The Legend of Zelda: Oracle of Seasons USA v1.0 ROM, Game Boy / Color emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/zelda-oracle-seasons-gbc-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
